@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.cho.cartacorrida",
+    "sha256_cert_fingerprints": ["CE:8C:7E:20:4B:72:60:34:F9:31:A0:DE:2B:26:CB:E4:78:2A:43:46:70:63:F0:C8:E6:8A:56:FA:69:07:73:C2"]
+  }
+}]
